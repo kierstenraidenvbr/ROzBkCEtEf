@@ -1,0 +1,6 @@
+import random
+
+bicycle_brands = ['Trek', 'Giant', 'Cannondale', 'Specialized', 'Scott']
+selected_brand = random.choice(bicycle_brands)
+
+print("My favorite bicycle brand is:", selected_brand)
